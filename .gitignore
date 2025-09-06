@@ -1,0 +1,12 @@
+# Ignore Node.js modules
+node_modules/
+
+# Ignore sensitive token files
+tokens.txt
+tokens.AutoTexter
+
+# Ignore user-specific data
+lotto.json
+
+# Ignore log files
+*.log
